@@ -164,6 +164,13 @@ export default function Home() {
           >
             GitHub
           </a>
+          <a
+            href="/curriculo-felipe-domiciano.pdf"
+            download="curriculo-felipe-domiciano.pdf"
+            className="rounded-lg border border-sky-400/60 bg-sky-500/10 px-5 py-3 font-semibold text-sky-300 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-200"
+          >
+            Baixar currículo (PDF)
+          </a>
         </div>
       </section>
 
@@ -296,6 +303,13 @@ export default function Home() {
             className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-sky-400 hover:text-sky-400"
           >
             GitHub
+          </a>
+          <a
+            href="/curriculo-felipe-domiciano.pdf"
+            download="curriculo-felipe-domiciano.pdf"
+            className="rounded-lg border border-sky-400/60 bg-sky-500/10 px-5 py-3 font-semibold text-sky-300 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-200"
+          >
+            Baixar currículo (PDF)
           </a>
         </div>
       </Secao>
