@@ -19,3 +19,7 @@ npm run typecheck
 ```
 
 LinkedIn: https://www.linkedin.com/in/domfelipe96/ · GitHub: https://github.com/Domfelipe96
+
+Para a imagem de compartilhamento (OpenGraph/Twitter) resolver com a URL pública,
+defina `NEXT_PUBLIC_SITE_URL` no build, ex.:
+`NEXT_PUBLIC_SITE_URL=https://exemplo.com npm run build`

@@ -1,10 +1,37 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const titulo = "Felipe Domiciano de Menezes | Desenvolvedor Front-End";
+const descricao =
+  "Portfólio de Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo: projetos, competências, trajetória e certificados.";
+
 export const metadata: Metadata = {
-  title: "Felipe Domiciano de Menezes | Desenvolvedor Front-End",
-  description:
-    "Portfólio de Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo: projetos, competências, trajetória e certificados.",
+  // Definir NEXT_PUBLIC_SITE_URL no build com a URL pública (prévia ou oficial)
+  // para as imagens de compartilhamento resolverem absolutas.
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  title: titulo,
+  description: descricao,
+  openGraph: {
+    title: titulo,
+    description: descricao,
+    type: "website",
+    locale: "pt_BR",
+    siteName: "Portfólio — Felipe Domiciano de Menezes",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo — projetos Leaf Tech, Football Predict e Currículo Felipe",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: titulo,
+    description: descricao,
+    images: ["/og.png"],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

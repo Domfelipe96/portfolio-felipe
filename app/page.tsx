@@ -3,25 +3,35 @@ const projetos = [
     nome: "Leaf Tech",
     descricao:
       "Loja virtual de hortifruti inspirada em delivery: catálogo com categorias, busca, estoque, carrinho, cadastro, login e rastreamento de entrega. Front-end em HTML, CSS e JavaScript publicado no GitHub Pages, com API Node/Express e MongoDB no Render.",
-    link: "https://domfelipe96.github.io/leaftech-frontend/",
-    rotulo: "Abrir a loja",
+    imagem: "/images/leaf-tech.webp",
+    alt: "Captura de tela do catálogo da Leaf Tech, com busca, filtros por categoria e produtos com preço e estoque",
     tags: ["JavaScript", "Node.js", "MongoDB", "GitHub Pages"],
+    links: [
+      { rotulo: "Abrir a loja", href: "https://domfelipe96.github.io/leaftech-frontend/" },
+      { rotulo: "Ver código", href: "https://github.com/Domfelipe96/leaftech-frontend" },
+    ],
   },
   {
     nome: "Football Predict",
     descricao:
       "Plataforma gratuita de palpites de placares de futebol, criada em parceria: placar exato vale 5 pontos, resultado certo vale 2, com ranking entre amigos e perfil público. Monorepo TypeScript com app Expo, API Fastify, worker e PostgreSQL.",
-    link: "https://football-predict-web.pages.dev/matches",
-    rotulo: "Abrir a plataforma",
+    imagem: "/images/football-predict.webp",
+    alt: "Captura de tela da tela de partidas do Football Predict, com jogos do dia, filtros por país e competição e botão para palpitar",
     tags: ["TypeScript", "React", "Fastify", "PostgreSQL"],
+    links: [
+      { rotulo: "Abrir a plataforma", href: "https://football-predict-web.pages.dev/matches" },
+    ],
   },
   {
     nome: "Currículo Felipe",
     descricao:
       "Minha primeira página pessoal, um currículo web em HTML criado em 2023, no começo da transição para a área de tecnologia. Fica como registro histórico de onde essa trajetória começou.",
-    link: "https://github.com/Domfelipe96/curriculo-felipe",
-    rotulo: "Ver no GitHub",
+    imagem: "/images/curriculo-felipe.webp",
+    alt: "Captura de tela da página de currículo web de 2023, com navegação principal e lista de conhecimentos",
     tags: ["HTML5", "CSS"],
+    links: [
+      { rotulo: "Ver no GitHub", href: "https://github.com/Domfelipe96/curriculo-felipe" },
+    ],
   },
 ];
 
@@ -29,20 +39,36 @@ const competencias = [
   { nome: "JavaScript", prova: "Leaf Tech em produção" },
   { nome: "HTML5", prova: "Currículo web e Leaf Tech" },
   { nome: "CSS", prova: "Interfaces responsivas dos projetos" },
+  { nome: "Node.js", prova: "API da Leaf Tech no Render" },
+  { nome: "Express.js", prova: "API da Leaf Tech" },
+  { nome: "MongoDB", prova: "Banco de dados da Leaf Tech" },
+  { nome: "API REST", prova: "API da Leaf Tech consumida pelo front-end" },
+  { nome: "Git", prova: "Versionamento dos projetos" },
+  { nome: "GitHub", prova: "Repositórios e publicação no GitHub Pages" },
   { nome: "TypeScript", prova: "Football Predict" },
   { nome: "React.js", prova: "Football Predict (Expo / React Native Web)" },
   { nome: "SQL", prova: "Banco de dados no Football Predict" },
   { nome: "Testes automatizados", prova: "Suíte do Football Predict" },
   { nome: "Java", prova: "Certificado Curso em Vídeo" },
-  { nome: "Python", prova: "Certificado Curso em Vídeo" },
+  { nome: "Python", prova: "Certificados Curso em Vídeo (Mundo 1 e 2)" },
   { nome: "PHP", prova: "Certificado Curso em Vídeo" },
+];
+
+const certificados = [
+  "Java Básico [40h]",
+  "Python 3 — Mundo 1 [40h]",
+  "Python 3 — Mundo 2 [40h]",
+  "JavaScript [40h]",
+  "Git e GitHub [20h]",
+  "PHP Básico [40h]",
 ];
 
 const trajetoria = [
   {
     periodo: "2023 — 2024",
     titulo: "Análise e Desenvolvimento de Sistemas — UNIP",
-    descricao: "Formação em ADS, base da transição para a área de tecnologia.",
+    descricao:
+      "Graduação em ADS concluída (jan/2023–dez/2024), base da transição para a área de tecnologia.",
   },
   {
     periodo: "mar/2024 — ago/2024",
@@ -52,19 +78,21 @@ const trajetoria = [
   },
   {
     periodo: "abr/2019 — dez/2021",
-    titulo: "Assistente administrativo de compras",
-    descricao: "Experiência administrativa que antecedeu a virada para TI.",
+    titulo:
+      "Assistente administrativo de compras — Portal Bartender Store Importadora e Exportadora",
+    descricao:
+      "Cargo CLT em tempo integral; experiência administrativa que antecedeu a virada para TI.",
   },
   {
     periodo: "2018 — 2020",
-    titulo: "Logística — UNINOVE",
-    descricao: "Primeira formação, na área de logística.",
+    titulo: "Tecnologia em Logística — UNINOVE",
+    descricao: "Primeira graduação, na área de logística.",
   },
 ];
 
 function Secao({ id, titulo, children }: { id: string; titulo: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8">
+    <section id={id} className="mx-auto w-full max-w-5xl scroll-mt-24 px-5 py-14 sm:px-8">
       <h2 className="mb-8 text-2xl font-bold tracking-tight text-white sm:text-3xl">
         <span className="mr-2 text-sky-400">#</span>
         {titulo}
@@ -78,21 +106,27 @@ export default function Home() {
   return (
     <main>
       <header className="sticky top-0 z-10 border-b border-white/10 bg-[#0a0f1e]/90 backdrop-blur">
-        <nav className="mx-auto flex w-full max-w-5xl items-center justify-between px-5 py-4 sm:px-8">
-          <a href="#inicio" className="font-bold text-white">
-            Felipe<span className="text-sky-400">.dev</span>
+        <nav className="mx-auto flex w-full max-w-5xl items-center justify-between gap-3 px-5 py-4 sm:px-8">
+          <a href="#inicio" className="flex items-center gap-2 font-bold text-white">
+            <span
+              aria-hidden="true"
+              className="flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500 text-sm font-extrabold text-white"
+            >
+              FD
+            </span>
+            <span className="hidden min-[480px]:inline">Felipe Domiciano</span>
           </a>
-          <div className="flex gap-4 text-sm text-slate-300 sm:gap-6">
+          <div className="flex gap-3 text-[13px] text-slate-300 sm:gap-6 sm:text-sm">
             <a className="hover:text-sky-400" href="#sobre">Sobre</a>
             <a className="hover:text-sky-400" href="#projetos">Projetos</a>
-            <a className="hover:text-sky-400" href="#competencias">Competências</a>
-            <a className="hover:text-sky-400" href="#trajetoria">Trajetória</a>
+            <a className="hidden hover:text-sky-400 min-[560px]:inline" href="#competencias">Competências</a>
+            <a className="hidden hover:text-sky-400 min-[560px]:inline" href="#trajetoria">Trajetória</a>
             <a className="hover:text-sky-400" href="#contato">Contato</a>
           </div>
         </nav>
       </header>
 
-      <section id="inicio" className="mx-auto w-full max-w-5xl px-5 pb-10 pt-20 sm:px-8 sm:pt-28">
+      <section id="inicio" className="mx-auto w-full max-w-5xl scroll-mt-24 px-5 pb-10 pt-20 sm:px-8 sm:pt-28">
         <p className="mb-3 font-mono text-sm text-sky-400">Olá, eu sou</p>
         <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-6xl">
           Felipe Domiciano
@@ -138,13 +172,14 @@ export default function Home() {
           <p>
             Meu contato com computadores vem desde a infância, mas a carreira começou em outra
             área: logística e administrativo. No fim de 2022, decidi fazer a virada para a
-            tecnologia e, em 2023, comecei a graduação em Análise e Desenvolvimento de Sistemas
-            na UNIP, com foco em desenvolvimento web e front-end.
+            tecnologia: em 2023, comecei a graduação em Análise e Desenvolvimento de Sistemas
+            na UNIP, com foco em desenvolvimento web e front-end, e concluí em dezembro de 2024.
           </p>
           <p>
             Desde então, transformei estudo em produto: atuei como Analista de Desenvolvimento de
             Sistemas, mantive sistemas internos e plataformas de e-commerce, e hoje desenvolvo
-            projetos próprios que estão publicados e em uso, como a Leaf Tech e o Football Predict.
+            projetos publicados e em uso, como a Leaf Tech e o Football Predict, que construo
+            em parceria.
           </p>
         </div>
       </Secao>
@@ -154,25 +189,41 @@ export default function Home() {
           {projetos.map((p) => (
             <article
               key={p.nome}
-              className="flex flex-col rounded-2xl border border-white/10 bg-white/5 p-6 transition hover:border-sky-400/50"
+              className="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:border-sky-400/50"
             >
-              <h3 className="text-lg font-bold text-white">{p.nome}</h3>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">{p.descricao}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {p.tags.map((t) => (
-                  <span key={t} className="rounded-full bg-sky-500/10 px-2.5 py-1 text-xs font-medium text-sky-300">
-                    {t}
-                  </span>
-                ))}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={p.imagem}
+                alt={p.alt}
+                width={1024}
+                height={640}
+                loading="lazy"
+                className="aspect-[16/10] w-full object-cover object-top"
+              />
+              <div className="flex flex-1 flex-col p-6">
+                <h3 className="text-lg font-bold text-white">{p.nome}</h3>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">{p.descricao}</p>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {p.tags.map((t) => (
+                    <span key={t} className="rounded-full bg-sky-500/10 px-2.5 py-1 text-xs font-medium text-sky-300">
+                      {t}
+                    </span>
+                  ))}
+                </div>
+                <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+                  {p.links.map((l) => (
+                    <a
+                      key={l.href}
+                      href={l.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="font-semibold text-sky-400 hover:text-sky-300"
+                    >
+                      {l.rotulo} →
+                    </a>
+                  ))}
+                </div>
               </div>
-              <a
-                href={p.link}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-5 font-semibold text-sky-400 hover:text-sky-300"
-              >
-                {p.rotulo} →
-              </a>
             </article>
           ))}
         </div>
@@ -187,8 +238,27 @@ export default function Home() {
             </div>
           ))}
         </div>
+        <h3 className="mb-4 mt-10 text-lg font-bold text-white">Certificados — Curso em Vídeo</h3>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {certificados.map((cert) => (
+            <li
+              key={cert}
+              className="rounded-xl border border-white/10 bg-white/5 px-5 py-4 text-sm font-medium text-slate-200"
+            >
+              {cert}
+            </li>
+          ))}
+        </ul>
         <p className="mt-6 text-sm text-slate-400">
-          Certificados: 6 cursos concluídos no Curso em Vídeo, incluindo Java, Python e PHP.
+          Verifique os certificados na minha página no{" "}
+          <a
+            href="https://www.cursoemvideo.com/hall-da-fama/felipe-domiciano/"
+            target="_blank"
+            rel="noreferrer"
+            className="font-semibold text-sky-400 hover:text-sky-300"
+          >
+            Hall da Fama do Curso em Vídeo →
+          </a>
         </p>
       </Secao>
 
