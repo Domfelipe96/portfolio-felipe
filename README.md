@@ -23,3 +23,11 @@ LinkedIn: https://www.linkedin.com/in/domfelipe96/ · GitHub: https://github.com
 Para a imagem de compartilhamento (OpenGraph/Twitter) resolver com a URL pública,
 defina `NEXT_PUBLIC_SITE_URL` no build, ex.:
 `NEXT_PUBLIC_SITE_URL=https://exemplo.com npm run build`
+
+## Publicação
+
+Automática via GitHub Actions (`.github/workflows/deploy.yml`): cada push na
+`main` (ou disparo manual em Actions → Deploy GitHub Pages) roda `npm ci`,
+builda com `NEXT_PUBLIC_SITE_URL=https://domfelipe96.github.io/portfolio-felipe`
+e publica a pasta `out/` na branch `gh-pages`, que o GitHub Pages serve em
+https://domfelipe96.github.io/portfolio-felipe/
