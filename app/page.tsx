@@ -94,7 +94,7 @@ function Secao({ id, titulo, children }: { id: string; titulo: string; children:
   return (
     <section id={id} className="mx-auto w-full max-w-5xl scroll-mt-24 px-5 py-14 sm:px-8">
       <h2 className="mb-8 text-2xl font-bold tracking-tight text-white sm:text-3xl">
-        <span className="mr-2 text-sky-400">#</span>
+        <span className="mr-2 text-cyan-300 [text-shadow:0_0_12px_rgba(0,229,255,0.9)]">#</span>
         {titulo}
       </h2>
       {children}
@@ -105,23 +105,23 @@ function Secao({ id, titulo, children }: { id: string; titulo: string; children:
 export default function Home() {
   return (
     <main>
-      <header className="sticky top-0 z-10 border-b border-white/10 bg-[#0a0f1e]/90 backdrop-blur">
+      <header className="sticky top-0 z-10 border-b border-cyan-400/30 shadow-[0_0_24px_rgba(0,229,255,0.15)] bg-[#020b18]/90 backdrop-blur">
         <nav className="mx-auto flex w-full max-w-5xl items-center justify-between gap-3 px-5 py-4 sm:px-8">
           <a href="#inicio" className="flex items-center gap-2 font-bold text-white">
             <span
               aria-hidden="true"
-              className="flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500 text-sm font-extrabold text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-lg bg-cyan-400 text-sm font-extrabold text-[#02131f] shadow-[0_0_18px_rgba(0,229,255,0.65)]"
             >
               FD
             </span>
             <span className="hidden min-[480px]:inline">Felipe Domiciano</span>
           </a>
           <div className="flex gap-3 text-[13px] text-slate-300 sm:gap-6 sm:text-sm">
-            <a className="hover:text-sky-400" href="#sobre">Sobre</a>
-            <a className="hover:text-sky-400" href="#projetos">Projetos</a>
-            <a className="hidden hover:text-sky-400 min-[560px]:inline" href="#competencias">Competências</a>
-            <a className="hidden hover:text-sky-400 min-[560px]:inline" href="#trajetoria">Trajetória</a>
-            <a className="hover:text-sky-400" href="#contato">Contato</a>
+            <a className="hover:text-cyan-400" href="#sobre">Sobre</a>
+            <a className="hover:text-cyan-400" href="#projetos">Projetos</a>
+            <a className="hidden hover:text-cyan-400 min-[560px]:inline" href="#competencias">Competências</a>
+            <a className="hidden hover:text-cyan-400 min-[560px]:inline" href="#trajetoria">Trajetória</a>
+            <a className="hover:text-cyan-400" href="#contato">Contato</a>
           </div>
         </nav>
       </header>
@@ -133,20 +133,20 @@ export default function Home() {
           alt="Foto de Felipe Domiciano de Menezes"
           width={128}
           height={128}
-          className="mb-6 h-32 w-32 rounded-full border-2 border-sky-400 object-cover"
+          className="mb-6 h-32 w-32 rounded-full border-2 border-cyan-300 object-cover shadow-[0_0_28px_rgba(0,229,255,0.55)]"
         />
-        <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-sm font-medium text-emerald-300">
-          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-400" />
+        <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-400/40 bg-cyan-400/10 px-3 py-1 text-sm font-medium text-cyan-300">
+          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-cyan-400" />
           Disponível para novas oportunidades
         </p>
-        <p className="mb-3 font-mono text-sm text-sky-400">Olá, eu sou</p>
+        <p className="mb-3 font-mono text-sm text-cyan-400">Olá, eu sou</p>
         <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-6xl">
           Felipe Domiciano
           <br />
           de Menezes
         </h1>
         <p className="mt-4 text-xl font-semibold text-slate-300 sm:text-2xl">
-          Desenvolvedor Front-End <span className="text-slate-500">· São Paulo, Brasil</span>
+          <span className="text-cyan-300 [text-shadow:0_0_14px_rgba(0,229,255,0.45)]">Desenvolvedor Front-End</span> <span className="text-slate-500">· São Paulo, Brasil</span>
         </p>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-400">
           Construo interfaces e produtos web de verdade: uma loja virtual de hortifruti no ar,
@@ -156,7 +156,7 @@ export default function Home() {
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href="#projetos"
-            className="rounded-lg bg-sky-500 px-5 py-3 font-semibold text-white transition hover:bg-sky-400"
+            className="rounded-lg bg-cyan-400 px-5 py-3 font-semibold text-[#02131f] shadow-[0_0_20px_rgba(0,229,255,0.5)] transition hover:bg-cyan-300 hover:shadow-[0_0_28px_rgba(0,229,255,0.75)]"
           >
             Ver projetos
           </a>
@@ -164,7 +164,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/domfelipe96/"
             target="_blank"
             rel="noreferrer"
-            className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-sky-400 hover:text-sky-400"
+            className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
           >
             LinkedIn
           </a>
@@ -172,14 +172,14 @@ export default function Home() {
             href="https://github.com/Domfelipe96"
             target="_blank"
             rel="noreferrer"
-            className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-sky-400 hover:text-sky-400"
+            className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
           >
             GitHub
           </a>
           <a
             href="/curriculo-felipe-domiciano.pdf"
             download="curriculo-felipe-domiciano.pdf"
-            className="rounded-lg border border-sky-400/60 bg-sky-500/10 px-5 py-3 font-semibold text-sky-300 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-200"
+            className="rounded-lg border border-cyan-400/60 bg-cyan-500/10 px-5 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/20 hover:text-cyan-200"
           >
             Baixar currículo (PDF)
           </a>
@@ -208,7 +208,7 @@ export default function Home() {
           {projetos.map((p) => (
             <article
               key={p.nome}
-              className="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:border-sky-400/50"
+              className="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition hover:border-cyan-300/70 hover:shadow-[0_0_24px_rgba(0,229,255,0.25)]"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -224,7 +224,7 @@ export default function Home() {
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">{p.descricao}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {p.tags.map((t) => (
-                    <span key={t} className="rounded-full bg-sky-500/10 px-2.5 py-1 text-xs font-medium text-sky-300">
+                    <span key={t} className="rounded-full bg-cyan-500/10 px-2.5 py-1 text-xs font-medium text-cyan-300">
                       {t}
                     </span>
                   ))}
@@ -236,7 +236,7 @@ export default function Home() {
                       href={l.href}
                       target="_blank"
                       rel="noreferrer"
-                      className="font-semibold text-sky-400 hover:text-sky-300"
+                      className="font-semibold text-cyan-400 hover:text-cyan-300"
                     >
                       {l.rotulo} →
                     </a>
@@ -274,7 +274,7 @@ export default function Home() {
             href="https://www.cursoemvideo.com/hall-da-fama/felipe-domiciano/"
             target="_blank"
             rel="noreferrer"
-            className="font-semibold text-sky-400 hover:text-sky-300"
+            className="font-semibold text-cyan-400 hover:text-cyan-300"
           >
             Hall da Fama do Curso em Vídeo →
           </a>
@@ -285,8 +285,8 @@ export default function Home() {
         <ol className="space-y-6 border-l border-white/10 pl-6">
           {trajetoria.map((t) => (
             <li key={t.titulo} className="relative">
-              <span className="absolute -left-[31px] top-1.5 h-2.5 w-2.5 rounded-full bg-sky-400" />
-              <p className="font-mono text-xs uppercase tracking-wide text-sky-400">{t.periodo}</p>
+              <span className="absolute -left-[31px] top-1.5 h-2.5 w-2.5 rounded-full bg-cyan-400" />
+              <p className="font-mono text-xs uppercase tracking-wide text-cyan-400">{t.periodo}</p>
               <h3 className="mt-1 font-bold text-white">{t.titulo}</h3>
               <p className="mt-1 max-w-2xl text-sm leading-relaxed text-slate-400">{t.descricao}</p>
             </li>
@@ -304,7 +304,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/domfelipe96/"
             target="_blank"
             rel="noreferrer"
-            className="rounded-lg bg-sky-500 px-5 py-3 font-semibold text-white transition hover:bg-sky-400"
+            className="rounded-lg bg-cyan-400 px-5 py-3 font-semibold text-[#02131f] shadow-[0_0_20px_rgba(0,229,255,0.5)] transition hover:bg-cyan-300 hover:shadow-[0_0_28px_rgba(0,229,255,0.75)]"
           >
             LinkedIn
           </a>
@@ -312,14 +312,14 @@ export default function Home() {
             href="https://github.com/Domfelipe96"
             target="_blank"
             rel="noreferrer"
-            className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-sky-400 hover:text-sky-400"
+            className="rounded-lg border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
           >
             GitHub
           </a>
           <a
             href="/curriculo-felipe-domiciano.pdf"
             download="curriculo-felipe-domiciano.pdf"
-            className="rounded-lg border border-sky-400/60 bg-sky-500/10 px-5 py-3 font-semibold text-sky-300 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-200"
+            className="rounded-lg border border-cyan-400/60 bg-cyan-500/10 px-5 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/20 hover:text-cyan-200"
           >
             Baixar currículo (PDF)
           </a>
