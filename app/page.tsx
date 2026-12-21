@@ -127,6 +127,18 @@ export default function Home() {
       </header>
 
       <section id="inicio" className="mx-auto w-full max-w-5xl scroll-mt-24 px-5 pb-10 pt-20 sm:px-8 sm:pt-28">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/felipe.jpg"
+          alt="Foto de Felipe Domiciano de Menezes"
+          width={128}
+          height={128}
+          className="mb-6 h-32 w-32 rounded-full border-2 border-sky-400 object-cover"
+        />
+        <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-sm font-medium text-emerald-300">
+          <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-400" />
+          Disponível para novas oportunidades
+        </p>
         <p className="mb-3 font-mono text-sm text-sky-400">Olá, eu sou</p>
         <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-6xl">
           Felipe Domiciano
