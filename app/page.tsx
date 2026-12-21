@@ -3,7 +3,7 @@ const projetos = [
     nome: "Leaf Tech",
     descricao:
       "Loja virtual de hortifruti inspirada em delivery: catálogo com categorias, busca, estoque, carrinho, cadastro, login e rastreamento de entrega. Front-end em HTML, CSS e JavaScript publicado no GitHub Pages, com API Node/Express e MongoDB no Render.",
-    imagem: "/images/leaf-tech.webp",
+    imagem: "images/leaf-tech.webp",
     alt: "Captura de tela do catálogo da Leaf Tech, com busca, filtros por categoria e produtos com preço e estoque",
     tags: ["JavaScript", "Node.js", "MongoDB", "GitHub Pages"],
     links: [
@@ -15,7 +15,7 @@ const projetos = [
     nome: "Football Predict",
     descricao:
       "Plataforma gratuita de palpites de placares de futebol, criada em parceria: placar exato vale 5 pontos, resultado certo vale 2, com ranking entre amigos e perfil público. Monorepo TypeScript com app Expo, API Fastify, worker e PostgreSQL.",
-    imagem: "/images/football-predict.webp",
+    imagem: "images/football-predict.webp",
     alt: "Captura de tela da tela de partidas do Football Predict, com jogos do dia, filtros por país e competição e botão para palpitar",
     tags: ["TypeScript", "React", "Fastify", "PostgreSQL"],
     links: [
@@ -26,7 +26,7 @@ const projetos = [
     nome: "Currículo Felipe",
     descricao:
       "Minha primeira página pessoal, um currículo web em HTML criado em 2023, no começo da transição para a área de tecnologia. Fica como registro histórico de onde essa trajetória começou.",
-    imagem: "/images/curriculo-felipe.webp",
+    imagem: "images/curriculo-felipe.webp",
     alt: "Captura de tela da página de currículo web de 2023, com navegação principal e lista de conhecimentos",
     tags: ["HTML5", "CSS"],
     links: [
@@ -129,7 +129,7 @@ export default function Home() {
       <section id="inicio" className="mx-auto w-full max-w-5xl scroll-mt-24 px-5 pb-10 pt-20 sm:px-8 sm:pt-28">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/felipe.jpg"
+          src="images/felipe.jpg"
           alt="Foto de Felipe Domiciano de Menezes"
           width={128}
           height={128}
@@ -177,7 +177,7 @@ export default function Home() {
             GitHub
           </a>
           <a
-            href="/curriculo-felipe-domiciano.pdf"
+            href="curriculo-felipe-domiciano.pdf"
             download="curriculo-felipe-domiciano.pdf"
             className="rounded-lg border border-cyan-400/60 bg-cyan-500/10 px-5 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/20 hover:text-cyan-200"
           >
@@ -317,7 +317,7 @@ export default function Home() {
             GitHub
           </a>
           <a
-            href="/curriculo-felipe-domiciano.pdf"
+            href="curriculo-felipe-domiciano.pdf"
             download="curriculo-felipe-domiciano.pdf"
             className="rounded-lg border border-cyan-400/60 bg-cyan-500/10 px-5 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/20 hover:text-cyan-200"
           >

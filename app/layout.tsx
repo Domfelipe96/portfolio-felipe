@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     siteName: "Portfólio — Felipe Domiciano de Menezes",
     images: [
       {
-        url: "/og.png",
+        url: "https://domfelipe96.github.io/portfolio-felipe/og.png",
         width: 1200,
         height: 630,
         alt: "Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo — projetos Leaf Tech, Football Predict e Currículo Felipe",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: titulo,
     description: descricao,
-    images: ["/og.png"],
+    images: ["https://domfelipe96.github.io/portfolio-felipe/og.png"],
   },
 };
 
