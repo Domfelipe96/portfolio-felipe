@@ -31,6 +31,10 @@ jobs:
       - name: Build (exportação estática)
         env:
           NEXT_PUBLIC_SITE_URL: https://domfelipe96.github.io/portfolio-felipe
+          # Opcionais: preencher nas variáveis do repositório após aprovação do Felipe
+          # (Search Console e Cloudflare Web Analytics). Vazias = nada é injetado.
+          NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ vars.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }}
+          NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN: ${{ vars.NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN }}
         run: npm run build
 
       - name: Publicar na branch gh-pages
