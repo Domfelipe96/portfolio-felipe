@@ -2,10 +2,10 @@ const projetos = [
   {
     nome: "Leaf Tech",
     descricao:
-      "Loja virtual de hortifruti inspirada em delivery: catálogo com categorias, busca, estoque, carrinho, cadastro, login e rastreamento de entrega. Front-end em HTML, CSS e JavaScript publicado no GitHub Pages, com API Node/Express e MongoDB no Render.",
+      "Loja virtual de hortifruti completa e no ar: catálogo de 20 produtos com fotos, busca, categorias e estoque, carrinho sem duplicados, cadastro e login, Meu Perfil com pedidos e status, e painel do gestor editável com acesso restrito. Front-end em HTML, CSS e JavaScript no GitHub Pages, com API Node/Express e MongoDB no Render.",
     imagem: "images/leaf-tech.webp",
-    alt: "Captura de tela do catálogo da Leaf Tech, com busca, filtros por categoria e produtos com preço e estoque",
-    tags: ["JavaScript", "Node.js", "MongoDB", "GitHub Pages"],
+    alt: "Captura de tela do catálogo da Leaf Tech, com busca, filtros por categoria e produto com foto, descrição, preço e estoque",
+    tags: ["JavaScript", "Node.js", "Express", "MongoDB"],
     links: [
       { rotulo: "Abrir a loja", href: "https://domfelipe96.github.io/leaftech-frontend/" },
       { rotulo: "Ver código", href: "https://github.com/Domfelipe96/leaftech-frontend" },
@@ -14,7 +14,7 @@ const projetos = [
   {
     nome: "Football Predict",
     descricao:
-      "Plataforma gratuita de palpites de placares de futebol, criada em parceria: placar exato vale 5 pontos, resultado certo vale 2, com ranking entre amigos e perfil público. Monorepo TypeScript com app Expo, API Fastify, worker e PostgreSQL.",
+      "Plataforma gratuita de palpites de futebol, criada em parceria: placar exato vale 5 pontos e resultado certo, 2. Tem notificações de início, gol e fim de jogo, grupos fechados de amigos com ranking do grupo, compartilhar resultado, histórico e estatísticas do usuário. Monorepo TypeScript com app Expo, API Fastify, worker e PostgreSQL.",
     imagem: "images/football-predict.webp",
     alt: "Captura de tela da tela de partidas do Football Predict, com jogos do dia, filtros por país e competição e botão para palpitar",
     tags: ["TypeScript", "React", "Fastify", "PostgreSQL"],
@@ -23,21 +23,22 @@ const projetos = [
     ],
   },
   {
-    nome: "Currículo Felipe",
+    nome: "DevFelipe — este portfólio",
     descricao:
-      "Minha primeira página pessoal, um currículo web em HTML criado em 2023, no começo da transição para a área de tecnologia. Fica como registro histórico de onde essa trajetória começou.",
-    imagem: "images/curriculo-felipe.webp",
-    alt: "Captura de tela da página de currículo web de 2023, com navegação principal e lista de conhecimentos",
-    tags: ["HTML5", "CSS"],
+      "Meu portfólio profissional, construído do zero e publicado com CI/CD: cada atualização na main passa por build e vai ao ar sozinha no GitHub Pages via GitHub Actions, com Dependabot e proteção da branch. Página única responsiva, tema neon, currículo em PDF e imagem de compartilhamento.",
+    imagem: "images/devfelipe.webp",
+    alt: "Captura de tela da página inicial deste portfólio, com foto, selo de disponibilidade, nome e título de desenvolvedor front-end",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "GitHub Actions"],
     links: [
-      { rotulo: "Ver no GitHub", href: "https://github.com/Domfelipe96/curriculo-felipe" },
+      { rotulo: "Abrir o site", href: "https://domfelipe96.github.io/portfolio-felipe/" },
+      { rotulo: "Ver código", href: "https://github.com/Domfelipe96/portfolio-felipe" },
     ],
   },
 ];
 
 const competencias = [
   { nome: "JavaScript", prova: "Leaf Tech em produção" },
-  { nome: "HTML5", prova: "Currículo web e Leaf Tech" },
+  { nome: "HTML5", prova: "Leaf Tech e este portfólio" },
   { nome: "CSS", prova: "Interfaces responsivas dos projetos" },
   { nome: "Node.js", prova: "API da Leaf Tech no Render" },
   { nome: "Express.js", prova: "API da Leaf Tech" },

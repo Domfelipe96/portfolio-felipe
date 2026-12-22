@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: "https://domfelipe96.github.io/portfolio-felipe/og.png",
         width: 1200,
         height: 630,
-        alt: "Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo — projetos Leaf Tech, Football Predict e Currículo Felipe",
+        alt: "Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo — projetos Leaf Tech, Football Predict e DevFelipe",
       },
     ],
   },

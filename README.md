@@ -2,7 +2,7 @@
 
 Portfólio pessoal de Felipe Domiciano de Menezes, desenvolvedor front-end em São Paulo.
 
-Construído do zero com Next.js, TypeScript e Tailwind CSS (página única responsiva com exportação estática): hero, sobre, projetos (Leaf Tech, Football Predict e Currículo Felipe), competências comprovadas, trajetória, certificados e contato.
+Construído do zero com Next.js, TypeScript e Tailwind CSS (página única responsiva com exportação estática): hero, sobre, projetos (Leaf Tech, Football Predict e o próprio DevFelipe), competências comprovadas, trajetória, certificados e contato.
 
 ## Rodar localmente
 
