@@ -23,6 +23,18 @@ const projetos = [
     ],
   },
   {
+    nome: "FreeAviator",
+    descricao:
+      "Jogo 100% gratuito, só com pontos e ranking, sem dinheiro nem prêmios: o avião decola, o multiplicador sobe (1,00x = 100 pontos) e você pula de paraquedas antes da queda para garantir os pontos da rodada. Conta própria, ranking geral e entre amigos, histórico e recorde salvo automaticamente. Front-end em HTML, CSS e JavaScript no GitHub Pages, com API Node/Express e MongoDB no Render.",
+    imagem: "images/freeaviator.webp",
+    alt: "Arte do FreeAviator: avião vermelho subindo em curva sobre fundo preto, com o aviso de jogo 100% gratuito, só pontos e ranking",
+    tags: ["JavaScript", "Node.js", "Express", "MongoDB"],
+    links: [
+      { rotulo: "Abrir o jogo", href: "https://domfelipe96.github.io/FreeAviator/" },
+      { rotulo: "Ver código", href: "https://github.com/Domfelipe96/FreeAviator" },
+    ],
+  },
+  {
     nome: "DevFelipe — este portfólio",
     descricao:
       "Meu portfólio profissional, construído do zero e publicado com CI/CD: cada atualização na main passa por build e vai ao ar sozinha no GitHub Pages via GitHub Actions, com Dependabot e proteção da branch. Página única responsiva, tema neon, currículo em PDF e imagem de compartilhamento.",
