@@ -37,9 +37,9 @@ const projetos = [
   {
     nome: "Museu do Futuro",
     descricao:
-      "Bilheteria de museu multitemático que nasceu como projeto integrador do 2º semestre de ADS (2023), um sistema em C no terminal, e foi remodernizada para a web mantendo a ideia original: 4 temas em exposição, ingressos integral, meia e isenta, perguntas de opinião e fluxo cliente/staff com aviso LGPD. Hoje tem conta própria, compra salva no banco, Minhas visitas e área Staff do gestor. Front-end em HTML, CSS e JavaScript no GitHub Pages, com API Node/Express e MongoDB no Render.",
+      "Bilheteria de museu que nasceu como projeto integrador do 2º semestre de ADS (2023), um sistema em C no terminal, e foi remodernizada para a web: hoje são 4 temas atualizados de esportes e artes (Copa do Mundo Feminina 2027, Olimpíadas Los Angeles 2028, Arte Urbana e Grafite e Cinema Brasileiro), cada um com enquete própria e voto salvo no banco, ingressos integral, meia e isenta, perguntas de opinião e fluxo cliente/staff com aviso LGPD. Conta própria com tela de perfil e estatísticas, compra salva no banco e área Staff do gestor. Front-end em HTML, CSS e JavaScript no GitHub Pages, com API Node/Express e MongoDB no Render.",
     imagem: "images/museu-do-futuro.webp",
-    alt: "Captura de tela da página inicial do Museu do Futuro, com o título Um museu, quatro mundos, botão Comprar ingresso e os quatro temas em exposição",
+    alt: "Captura de tela da página inicial do Museu do Futuro, com o título Um museu, quatro mundos, os temas de esportes e artes (Copa Feminina 2027, Olimpíadas 2028, arte urbana e cinema brasileiro) e botão Comprar ingresso",
     tags: ["C", "JavaScript", "Node.js", "MongoDB"],
     links: [
       { rotulo: "Abrir o site", href: "https://domfelipe96.github.io/museu-do-futuro/" },
