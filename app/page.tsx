@@ -35,6 +35,18 @@ const projetos = [
     ],
   },
   {
+    nome: "Museu do Futuro",
+    descricao:
+      "Bilheteria de museu multitemático que nasceu como projeto integrador do 2º semestre de ADS (2023), um sistema em C no terminal, e foi remodernizada para a web mantendo a ideia original: 4 temas em exposição, ingressos integral, meia e isenta, perguntas de opinião e fluxo cliente/staff com aviso LGPD. Hoje tem conta própria, compra salva no banco, Minhas visitas e área Staff do gestor. Front-end em HTML, CSS e JavaScript no GitHub Pages, com API Node/Express e MongoDB no Render.",
+    imagem: "images/museu-do-futuro.webp",
+    alt: "Captura de tela da página inicial do Museu do Futuro, com o título Um museu, quatro mundos, botão Comprar ingresso e os quatro temas em exposição",
+    tags: ["C", "JavaScript", "Node.js", "MongoDB"],
+    links: [
+      { rotulo: "Abrir o site", href: "https://domfelipe96.github.io/museu-do-futuro/" },
+      { rotulo: "Ver código", href: "https://github.com/Domfelipe96/museu-do-futuro" },
+    ],
+  },
+  {
     nome: "DevFelipe — este portfólio",
     descricao:
       "Meu portfólio profissional, construído do zero e publicado com CI/CD: cada atualização na main passa por build e vai ao ar sozinha no GitHub Pages via GitHub Actions, com Dependabot e proteção da branch. Página única responsiva, tema neon, currículo em PDF e imagem de compartilhamento.",
