@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://domfelipe96.github.io/portfolio-felipe/sitemap.xml
